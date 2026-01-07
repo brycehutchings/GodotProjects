@@ -1,0 +1,37 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="MinimalXR"
+run/main_scene="uid://c0n3fiv36ow74"
+config/features=PackedStringArray("4.6", "Forward Plus")
+config/icon="res://icon.svg"
+
+[dotnet]
+
+project/assembly_name="MinimalXR"
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+
+[rendering]
+
+rendering_device/driver.windows="d3d12"
+
+[xr]
+
+openxr/enabled=true
+openxr/reference_space=0
+openxr/environment_blend_mode=2
+openxr/submit_depth_buffer=true
+openxr/extensions/hand_interaction_profile=true
+shaders/enabled=true
